@@ -1,0 +1,209 @@
+body{
+    background-color: #f3e8ff;
+    font-family: 'Calibri';
+    margin: 0;
+    min-height: 100vh;
+}
+
+.registration_form{
+    background-color: #ffffff;
+    width: 30%;
+    margin: 5% auto;
+    padding: 1.5em;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+input{
+    width: 95%;
+    margin: .1em auto;
+    padding: .5em .2em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline-color: #7b2cbf;
+}
+
+label{
+    color: #333;
+    font-size: 1.25em;
+    display: block;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+input[type='submit']{
+    width: 98.5%;
+    background-color: #7b2cbf;
+    color: #ffffff;
+    border:none;
+    padding: 1em 0em;
+    font-size: 1em;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+input[type='submit']:hover {
+    background-color: #5a189a;
+}
+
+.navbar{
+    background-color: #240046;
+    margin: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 100%;
+    top: 0;
+    padding: 18px;
+}
+
+.left-list{
+    text-align: left;
+    display:inline-block;
+    margin: 0;
+    width: 80%;
+}
+
+.left-list li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+    color: white;
+}
+
+.left-list li:hover{
+    background: #7b2cbf;
+}
+
+.right-list{
+    text-align: right;
+    display: inline-block;
+    margin: 0;
+}
+
+.right-list li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+    color: white;
+}
+
+.right-list li:hover{
+    background-color: #7b2cbf;
+}
+
+.logo{
+    background-image: url('chemistry.png');
+    background-size: 2.5em;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    height: 100%;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.login-title{
+    border-bottom: 2px solid #7b2cbf;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.alert{
+    text-align: center;
+    color: red;
+    font-size: .8em;
+    font-weight: bold;
+}
+
+.container{
+    background-color: #ffffff;
+    width: 80%;
+    min-height: 40vh;
+    margin: 20px auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.banner{
+    background-image: url('creativity.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 20vh;
+    width: 100%;
+    color: white;
+}
+
+.profile_pic{
+    background-image: url('startup.png');
+    background-size: cover;
+    position: relative;
+    z-index: 200;
+    width: 20vh;
+    height: 20vh;
+    background-color: #ffffff;
+    border-radius: 100px;
+    left: 10vh;
+    top: 5vh;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.container h2{
+    margin: 0;
+    position: relative;
+    top: 15vh;
+    left: 32vh;
+    font-size: 2em; 
+}
+
+.post-container{
+    width: 75%;
+    margin: 8vh auto;
+    padding: 5vh;
+}
+
+#post_area{
+    width: 100%;
+    resize: none;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 15px;
+    height: 5em;
+    border: 1px solid #ccc;
+}
+
+.post{
+    padding: 1em;
+    margin: .5em auto;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    background: #fafafa;
+    color: #333;
+}
+
+.post-pic{
+    font-weight: bold;
+    color: #7b2cbf;
+}
+
+.post-text{
+    padding-left:2em;
+    margin:.5em;
+}
+
+.timeline-container {
+    position: relative;
+    margin: 1em auto;
+    min-height: 40vh;
+    width: 60%;
+    background-color: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 2em;
+    border-radius: 15px;
+}
